@@ -127,9 +127,9 @@ A quick, painless automated test (usually otoacoustic emissions, sometimes ABR) 
 | Screen | Result | Date received | Action |
 |---|---|---|---|
 | Congenital hypothyroidism | | | |
-| **G6PD** | | | If deficient → read §3 again, tell all doctors |
-| Congenital adrenal hyperplasia | | | |
-| Metabolic panel | | | |
+| **G6PD** | Normal | Booklet (tested at birth); confirmed 14 Nov 2026 | None — not deficient |
+| Congenital adrenal hyperplasia | Normal | KKH NENS report, sample 28 Oct 2026 | None |
+| Metabolic panel | All within normal limits | KKH NENS report, sample 28 Oct 2026 | None — panel also: CF Normal, SCID Normal, Biotinidase Normal, Galactosaemia Normal |
 | Hearing | | | |
 
 ## 8. The first 72 hours at home

@@ -14,14 +14,15 @@
 | **Born** | Mon 26 Oct 2026, 19:45, Thomson Medical Centre |
 | **Birth weight / length / head** | 3,590 g / 52 cm / 35 cm |
 | **Nationality** | Indonesian |
-| **Singapore status** | Special Pass (ICA advisory note) — **expires Mon 7 Dec 2026** |
+| **Singapore status** | Special Pass (ICA advisory note) — **expires Mon 7 Dec 2026**; MOM extension requested 30 Nov 2026 (reply expected ~3 Dec); Dependant's Pass pending (decision expected ~4 Dec) |
 | **Birth certificate** | T2623027B (issued 27 Oct 2026) |
-| **Passport** | Indonesian — number: **______________** (once issued) |
-| **G6PD status** | ☐ Normal ☐ Deficient ☐ **Unknown — check the discharge summary / ask the PD** |
+| **Passport** | Indonesian — No. **X8417836** (issued 11 Nov 2026, valid to 11 Nov 2031) |
+| **G6PD status** | ☑ Normal ☐ Deficient — per health booklet (cord-blood test at birth), confirmed 14 Nov 2026 |
+| **Blood type** | A positive (A+) |
 | **Allergies / conditions** | **______________________________________________** |
-| **Feeding** | ☐ Breast ☐ Expressed ☐ Formula ☐ Mixed — current volumes: **______________** |
-| **Parents** | Eric **______________** (phone **______________**) · Ervina **______________** (phone **______________**) |
-| **PD** | Dr **______________** · clinic **______________** · phone **______________** · after-hours **______________** |
+| **Feeding** | ☑ Breast (direct) + expressed bottle — one bottle/day, up to **105 ml** (Dr Leo's ceiling, 26 Nov 2026); formula not yet accepted |
+| **Parents** | Eric **Leonardo Lim** (phone **8317 5965**) · Ervina **______________** (phone **______________**) |
+| **PD** | Dr **Leo Deng Jin** · clinic **Kids Clinic @ Bukit Batok (Le Quest Mall)** · phone **6011 1530** · after-hours **______________** |
 | **Emergency contact if parents unreachable** | **______________** · phone **______________** · relationship **______________** |
 
 ---
@@ -63,7 +64,7 @@
 | BMSG breastfeeding helpline (9am–9pm) | **6339 3558** |
 | SOS emotional support (24h) | **1-767** / WhatsApp **9151 1767** |
 | IMH Mental Health Helpline (24h) | **6389 2222** |
-| Our PD | **______________** |
+| Our PD | **6011 1530** (Kids Clinic @ Bukit Batok — Dr Leo Deng Jin) |
 | Our GP (Ervina) | **______________** |
 
 ---
