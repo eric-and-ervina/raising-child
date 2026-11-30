@@ -1,10 +1,10 @@
-# NOW — Tue 10 Nov 2026 (Day 16, Week 3)
+# NOW — Mon 30 Nov 2026 (Day 36, Week 6)
 
-> **This is the live page.** It answers three questions: *where are we, what is due next, and what is still blank.* The reference files explain; this file decides. Update it every Sunday, or daily in Week 3, and keep it at the top of the repo.
+> **This is the live page.** It answers three questions: *where are we, what is due next, and what is still blank.* The reference files explain; this file decides. Update it every Sunday, or daily in a paperwork week, and keep it at the top of the repo.
 >
-> **Eldric:** 16 days old (26 Oct = Day 1, the repo's convention). Born Mon 26 Oct 2026 at TMC — 3,590 g, 52 cm, head 35 cm. **Special Pass expires Mon 7 Dec 2026.**
+> **Eldric:** 36 days old (26 Oct = Day 1, the repo's convention). Born Mon 26 Oct 2026 at TMC — 3,590 g, 52 cm, head 35 cm. **Special Pass expires Mon 7 Dec 2026 — extension requested 30 Nov (see below).**
 >
-> **Last repo update before this page:** Tue 3 Nov 2026. The 4 Nov outcomes are now recorded (updated Tue 10 Nov): Pencatatan Kelahiran collected 4 Nov (No. 0317/KONS-SPL/XI/26, name correct); passport applied 4 Nov and delivered 7 Nov with a **name typo ("ELDRIC MAECRICK LIM")**; KBRI accepted the error as theirs, retook Eldric's photo on 10 Nov, fee waived — **collect the corrected passport Wed 11 Nov, 15:00–17:00**.
+> **Since the last update (Tue 10 Nov):** corrected passport collected 11 Nov (No. X8417836, valid to 11 Nov 2031); DP submitted 13 Nov, decision expected ~4 Dec; 1-month visit done Thu 26 Nov at Kids Clinic @ Bukit Batok (Dr Leo) — **4.7 kg, 58 cm**; confinement ended 22 Nov and home cooking continues off-plan; and tonight, 30 Nov, Eric submitted the **MOM Special Pass extension** — reply by email within 3 working days (~3 Dec).
 
 ---
 
@@ -12,12 +12,12 @@
 
 | # | Action | Why now | Owner | Due | Done |
 |---|---|---|---|---|---|
-| 1 | **Transcribe the discharge + Day 3–5 record** — APGAR, discharge weight, bilirubin, **G6PD**, hearing, Vitamin K / BCG / Hep B. | These are the only baseline numbers. G6PD changes what you avoid for life. | Eric | Today | ☐ |
-| 2 | ✅ **4 Nov KBRI outcome — confirmed.** Pencatatan Kelahiran collected (No. 0317/KONS-SPL/XI/26); passport applied at the same visit, delivered 7 Nov with a name typo. Correction photo retaken 10 Nov; **collect the corrected passport Wed 11 Nov, 15:00–17:00** (anyone may collect, with the payment slip receipt). | The DP cannot be issued without the passport. | Eric | Wed 11 Nov | ✅ |
-| 3 | **Confirm the DP application with HR** — has it been submitted? If not, submit this week. | MOM: apply within 6 weeks of birth (**7 Dec**). Mid-Nov is the buffer, not the deadline. | Eric | Fri 13 Nov | ☐ |
-| 4 | **Confirm insurance** — both employers' group cover; add Eldric. | Application windows are often 30–90 days from birth: the earliest could close **~25 Nov**. | Eric | Fri 21 Nov | ☐ |
-| 5 | **Book** the 1-month PD (~26 Nov) and Ervina's 6-week check (~7 Dec). | Both are already inside the next four weeks. | Both | Fri 13 Nov | ☐ |
-| 6 | **Personalise the emergency card** — PD name/number, hospital route, parents' phones. Copy to each wallet + fridge. | You cannot look this up at 3 a.m. See [`health/emergency-card.md`](health/emergency-card.md). | Eric | Today | ☐ |
+| 1 | **Watch for MOM's extension reply** (email to Eric). It bridges the 7 Dec Special Pass expiry while the DP is decided. | Submitted 30 Nov; MOM replies within 3 working days. | Eric | ~Wed 3 Dec | ☐ |
+| 2 | **DP outcome check** — ask Stephanie / check myMOM. If approved, HR completes issuance (S$225, employer-paid; no fingerprint/photo step under 6). | Decision expected ~3 weeks from the 13 Nov filing. | Eric | Thu 4 Dec | ☐ |
+| 3 | **Decide the Kids Clinic vaccination package** (Package A Stage 1: $1,356.51 with GST vs pay-per-visit) and confirm the **PCV10 vs PCV20** discrepancy with the clinic. | The 22 Dec visit is the first package visit; à la carte that day is ~$499 with GST + consultation. | Both | Before Tue 22 Dec | ☐ |
+| 4 | **Draft the pumping programme + feeding sheet for Eric's mother** (office days 28–31 Dec; rhythm-and-drainage, not fixed ml — per-feed intake can't be measured). | She covers Eldric solo 28–31 Dec; the sheet has to exist before she arrives on 25 Dec. | Eric | Mid-Dec | ☐ |
+| 5 | **Ervina's Dr Paul postpartum review — outstanding.** She cancelled outright (lochia still present) and chose no new date. It is also her exercise/diastasis clearance gate; no exercise until it happens. | Her call — recorded here so it isn't lost, not as a booking. | Ervina | — | ☐ |
+| 6 | **Thomson final bill / refund** — interim refund due is $1,241.35; the final bill still hasn't arrived (as of 26 Nov). Chase Patient Services mid-Dec if it stays silent. | The refund only follows the final bill. | Eric | ~15 Dec | ☐ |
 
 ---
 
@@ -25,24 +25,24 @@
 
 | Field | Where it belongs | Status |
 |---|---|---|
-| PD name / clinic / phone / after-hours route | `health/pd-visits-and-vaccinations.md`, `health/red-flags-and-emergencies.md`, `food-and-feeding/breastfeeding.md`, emergency card | ☐ blank |
-| **G6PD result** | `health/newborn-screening-and-discharge.md` §7, emergency card | ☐ blank |
+| PD name / clinic / phone / after-hours route | `health/pd-visits-and-vaccinations.md`, `health/red-flags-and-emergencies.md`, `food-and-feeding/breastfeeding.md`, emergency card | ✅ Dr Leo Deng Jin, Kids Clinic @ Bukit Batok (Le Quest Mall), **6011 1530** — after-hours route still not confirmed |
+| **G6PD result** | `health/newborn-screening-and-discharge.md` §7, emergency card | ✅ **Normal** (health booklet, cord-blood test at birth; confirmed 14 Nov). Blood type **A+** |
 | APGAR (1 / 5 min) | `health/newborn-screening-and-discharge.md` §7 | ☐ blank |
 | Discharge weight + % loss | `health/newborn-screening-and-discharge.md` §7 | ✅ 3,475 g (−3.2% from the 3,590 g birth weight) |
-| Bilirubin at discharge / Day 3–5 result | `health/newborn-screening-and-discharge.md` §7, `health/pd-visits-and-vaccinations.md` | 🔶 213 µmol/L at the 31 Oct PD visit (cutoff 250); discharge value not recorded. PD clinic advised monitoring within one month (6 Nov call); 9 Nov home check: yellow to the belly only, eyes clear |
+| Bilirubin / jaundice | `health/newborn-screening-and-discharge.md` §7, `health/pd-visits-and-vaccinations.md` | 🔶 213 µmol/L at the 31 Oct visit (cutoff 250). **26 Nov: Dr Leo re-checked — still present but improving; no action ordered.** Watch: spread to legs/feet, too sleepy to feed, pale stools/dark urine, fever ≥38 °C |
 | Hearing screening result | `health/newborn-screening-and-discharge.md` §7 | ☐ blank |
 | Birth procedures actually given (Vitamin K, BCG, Hep B 1) | `health/newborn-screening-and-discharge.md` §7, vaccination table | ✅ All three given on 26 Oct (Vitamin K, BCG, Hep B dose 1) |
 | Day 3–5 weight | `health/pd-visits-and-vaccinations.md`, `health/weight-and-growth.md` §1/§7 | 🔶 No separate Day 3–5 reading on file; nearest: 3,475 g at discharge, 3.47 kg at the 31 Oct PD visit |
 | Day 10–14 weight (4–8 Nov) | `health/weight-and-growth.md` §1/§7, program §9 | ☐ blank |
 | Nearest hospital + 3 a.m. route | `health/red-flags-and-emergencies.md`, emergency card | ☐ blank |
 | Infant CPR course booked? | `health/red-flags-and-emergencies.md` | ☐ not booked |
-| DP submission date / status | `admin-and-money/42-day-paperwork-checklist.md` step 4 | ☐ unconfirmed |
-| Insurance policy / group cover | checklist step 6 + folder list | ☐ not started |
-| Ervina's exact return date | checklist step 7 | ☐ unconfirmed |
-| 1-month PD + 6-week check bookings | `health/pd-visits-and-vaccinations.md` | ☐ not booked |
-| Feeding decision (direct / expressed / mixed) + observed feed | `food-and-feeding/breastfeeding.md` §9 | ☐ blank |
-| Household plan after confinement ends **22 Nov** | program §5 (Week 4) | ☐ not decided |
-| Childcare research owner / decision | program §5, `development/` | ☐ not assigned |
+| DP submission date / status | `admin-and-money/42-day-paperwork-checklist.md` step 4 | 🔶 **Submitted 13 Nov 2026** (App. No. A131126527548); decision expected ~4 Dec; Special Pass extension filed 30 Nov as the bridge |
+| Insurance policy / group cover | checklist step 6 + folder list | ☐ not started — window runs to ~24 Jan 2027 at the 90-day end |
+| Ervina's exact return date | checklist step 7 | 🔶 **Mon 21 Dec 2026** planned; annual leave 21–24 Dec intended (not finalised); likely in office 28–31 Dec |
+| 1-month PD + 6-week check bookings | `health/pd-visits-and-vaccinations.md` | 🔶 1-month PD ✅ done 26 Nov (4.7 kg, 58 cm). 6-week check (Dr Paul) ☐ outstanding — cancelled, no new date |
+| Feeding decision (direct / expressed / mixed) + observed feed | `food-and-feeding/breastfeeding.md` §9 | ✅ Mostly direct breastfeeding + one expressed bottle/day; **bottle ceiling 105 ml** (Dr Leo, 26 Nov — 90 ml is already enough at 4.7 kg). Formula deferred until he calmly accepts it |
+| Household plan after confinement ends **22 Nov** | program §5 (Week 4) | ✅ Home cooking continues off-plan (post-confinement meal programme) |
+| Childcare research owner / decision | program §5, `development/` | 🔶 Infant care from **Jan 2027** (from 2 months old); centre provides no milk — parents supply bottles, breast milk, nappies; travel by public transport |
 
 ---
 
@@ -51,25 +51,28 @@
 | Date | What | Where the detail lives |
 |---|---|---|
 | **Thu 29 – Sat 31 Oct** | Day 3–5 jaundice + weight visit — **done Sat 31 Oct (Dr Janice): 3.47 kg; bilirubin 213 µmol/L (cutoff 250)** | `health/pd-visits-and-vaccinations.md` |
-| **~4–8 Nov** | Back to birth weight (Day 10–14) — **PAST; record the weight** | `health/weight-and-growth.md` §1 |
 | **Mon 9 Nov** | MOM's 14-day registration target — done 27 Oct (ICA's legal deadline is 42 days / 7 Dec) | checklist step 1 |
-| **~22 Nov** | Confinement meals end — household plan takes over | program §5 (Week 4) |
-| **~25 Nov** | Earliest possible insurance window close (if the plan uses 30 days) | checklist step 6 |
-| **Thu 26 Nov** | 1-month PD visit + Hep B dose 2 | `health/pd-visits-and-vaccinations.md` |
-| **~30 Nov** | Earliest date to request a Special Pass extension — only if the advisory note is within 7 days of expiry | checklist fallback |
-| **Mon 7 Dec** | **Special Pass expires** · Ervina's 6-week postnatal check · Day 42 | checklist / `health/postpartum-recovery.md` |
-| **~26 Dec** | 2-month PD visit + first vaccine round; infant care possible from 2 months | `health/pd-visits-and-vaccinations.md` |
-| **~18 Jan 2027** | Ervina returns to work — care arrangement already in place | checklist step 7 / program §7 |
+| **Wed 11 Nov** | Corrected passport collected — **X8417836, valid to 11 Nov 2031** | checklist step 3 |
+| **Fri 13 Nov** | Dependant's Pass submitted (A131126527548) | checklist step 4 |
+| **Sun 22 Nov** | Confinement ended — home cooking continues off-plan | program §5 |
+| **Thu 26 Nov** | 1-month PD visit — **done: 4.7 kg, 58 cm**; BioGaia drops continued to 5–6 months; bottle ceiling 105 ml | `health/pd-visits-and-vaccinations.md` |
+| **Mon 30 Nov** | Special Pass extension window opened — **submitted the same evening**; MOM reply ~3 Dec | checklist fallback |
+| **~Thu 4 Dec** | DP decision expected | checklist step 4 |
+| **Mon 7 Dec** | **Special Pass expires** (extension in flight) · Day 42 | checklist |
+| **Mon 21 Dec** | Ervina returns to work (annual leave planned 21–24 Dec, not finalised) | checklist step 7 |
+| **Tue 22 Dec, 11:30** | **2-month vaccinations** — 6-in-1 (incl. Hep B dose 2), Rotarix, PCV10. Bring NETS/PayNow — the clinic did not take a credit card on 26 Nov | `health/pd-visits-and-vaccinations.md` |
+| **Thu 25 Dec – Fri 2 Jan** | Eric's mother in Singapore, covering Eldric (freezer stash); Ervina likely in office 28–31 Dec | program §7 |
+| **Jan 2027** | Infant care starts. Ervina's Jakarta business trip possible (proposed, not decided — trips recur ~every 3–4 months) | program §7 |
 | **~26 Apr 2027** | 6-month PD visit; weaning readiness | `food-and-feeding/` (future) |
 
 ---
 
-## Week 3 focus (9–15 Nov) — from the program
+## Week 6 focus (30 Nov – 6 Dec)
 
-- **Feeding:** possible growth-spurt days; supply settling; re-check the latch if nipples are sore.
-- **Care:** real bath routine 2–3× a week; daily tummy time; keep visitors outside feed windows.
-- **Admin:** KBRI passport progressing; DP chase; decide who cooks after **22 Nov**; assign the childcare-research owner; cull gear that isn't used in 689 sqft.
-- **Checkpoint:** **seven straight days of log rows — no blanks.**
+- **Paperwork:** MOM extension reply (~3 Dec) and DP outcome (~4 Dec) land this week — the 7 Dec expiry is covered either way.
+- **Feeding:** night feeds on demand — no scheduled waking (settled 30 Nov; he is gaining ~36 g/day). Milk storage moves to **120 ml flat bags from 1 Dec**. Ervina pumps once a day + suction collector; the collector carries ~half the yield and is the spill risk.
+- **Health:** cradle cap (noticed 30 Nov) — soften with oil before the bath, gentle shampoo, never pick the scales; mention at the 22 Dec visit. Post-wash facial redness: pat-don't-rub test running (zero soap, lukewarm water, timed photos) — photos mid-flare are the evidence for Dr Leo.
+- **Admin:** start the pumping programme + feeding sheet for the 25 Dec grandmother cover.
 
 Full week-by-week: [`health/first-six-weeks-program.md`](health/first-six-weeks-program.md) §5.
 
@@ -79,13 +82,13 @@ Full week-by-week: [`health/first-six-weeks-program.md`](health/first-six-weeks-
 
 | Date | Feeds (n) | Wet | Dirty | Longest night gap | Ervina's 4-h block? | Notes / anything worrying |
 |---|---|---|---|---|---|---|
-| Mon 9 Nov | | | | | | |
-| Tue 10 Nov | | | | | | |
-| Wed 11 Nov | | | | | | |
-| Thu 12 Nov | | | | | | |
-| Fri 13 Nov | | | | | | |
-| Sat 14 Nov | | | | | | |
-| Sun 15 Nov | | | | | | |
+| Mon 30 Nov | | | | | | Cradle cap noticed; MOM extension submitted |
+| Tue 1 Dec | | | | | | |
+| Wed 2 Dec | | | | | | |
+| Thu 3 Dec | | | | | | MOM reply expected |
+| Fri 4 Dec | | | | | | DP decision expected |
+| Sat 5 Dec | | | | | | |
+| Sun 6 Dec | | | | | | |
 
 **Sunday review, 20 minutes:** [`health/first-six-weeks-program.md`](health/first-six-weeks-program.md) §8. One change for next week, written down.
 
@@ -111,4 +114,4 @@ Full week-by-week: [`health/first-six-weeks-program.md`](health/first-six-weeks-
 - `README.md` "Status" is a changelog and still describes Day 3 — it is not a status.
 - `parenting/parenting-guide-raising-a-healthy-grounded-boy.md:5` still says "11 weeks / week 29".
 - `shopping/chosen-shopping-list.md:685–687` still says EDD 1 Nov and moving 19 Sep.
-- The **7 Dec** date appears in several files. When it changes, change it here first, then propagate.
+- The **7 Dec** date appears in several files. The extension request doesn't change the printed expiry — if MOM grants a new date, change it here first, then propagate.
