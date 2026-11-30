@@ -1,7 +1,7 @@
 # Newborn Screening & Discharge — What the Hospital Did, and the Paper Trail Home
 
 > **For:** Eric + Ervina. Eldric, born Mon 26 Oct 2026 at Thomson Medical Centre — discharge expected **Wed 28 Oct 2026**.
-> **Why this file exists:** the first days are a blur, and the procedures, tests and results from the birth stay are exactly the records you get asked for later — by the PD, by the insurer, and by the CDA vaccination verification that his Dependant's Pass depends on ([`../admin-and-money/42-day-paperwork-checklist.md`](../admin-and-money/42-day-paperwork-checklist.md) steps 5 and 6). **Record what was actually done rather than assuming** — this file has the blanks.
+> **Why this file exists:** the first days are a blur, and the procedures, tests and results from the birth stay are exactly the records you get asked for later — by the PD, by the insurer, and by the infant-care centre ([`../admin-and-money/insurance.md`](../admin-and-money/insurance.md), [`../development/childcare-plan.md`](../development/childcare-plan.md)). *(Note: CDA vaccination verification is **not** required for Singapore-born Eldric — verified 13 Nov 2026.)* **Record what was actually done rather than assuming** — this file holds the birth-stay record.
 > *General information, not medical advice. What actually happened to Eldric is printed on his discharge summary; that document is the authority, and this file is where you copy it.*
 
 ---
@@ -96,30 +96,31 @@ A quick, painless automated test (usually otoacoustic emissions, sometimes ABR) 
 
 ## 7. Eldric's record
 
-> **Record status — Tue 10 Nov 2026:** every field below is still blank. The discharge summary is the source; ten minutes with it now saves a frantic search later. **Do not leave G6PD unknown** — if he is deficient, it changes what he must avoid (fava beans, certain drugs, naphthalene) and every doctor needs to know. See [`../NOW.md`](../NOW.md) for the transcription checklist.
+> **Record status — Mon 30 Nov 2026:** core screening results (G6PD Normal, Blood type A+, KKH NENS CAH & metabolic panels Normal), discharge weight (3,475 g), and birth jabs are filled below. Still blank from the discharge summary: **APGAR**, **hearing screening**, and **congenital hypothyroidism** (copy from the TMC discharge paper when next in hand). Live blanks list: [`../NOW.md`](../NOW.md).
 
-**Birth stay — fill from the discharge summary on Wed 28 Oct.**
+**Birth stay — filled from TMC records / health booklet.**
 
 | | |
 |---|---|
-| APGAR (1 min / 5 min) | |
-| Birth weight / length / head | 3,590 g / 52 cm / 35 cm |
-| Weight at discharge | g ( % loss from birth weight) |
-| Bilirubin at discharge | (repeat needed? ☐ ) |
-| Discharge date / time | Wed 28 Oct 2026, |
-| Delivering doctor / ward | |
-| Paediatrician on duty | |
+| APGAR (1 min / 5 min) | _(blank — copy from discharge summary)_ |
+| Birth weight / length / head | **3,590 g / 52 cm / 35 cm** |
+| Blood type | **A positive (A+)** |
+| Weight at discharge | **3,475 g (−3.2% loss from birth weight)** |
+| Bilirubin at discharge | _(discharge figure blank; follow-up 31 Oct: **213 µmol/L**, cutoff 250; 26 Nov Dr Leo: still present, improving)_ |
+| Discharge date / time | Wed 28 Oct 2026, _(time blank)_ |
+| Delivering doctor / ward | _(blank)_ |
+| Paediatrician on duty | _(blank)_ |
 
 **Procedures given**
 
 | Procedure | Done? | Date/time | Notes |
 |---|---|---|---|
-| Vitamin K | ☐ | | |
-| BCG | ☐ | | |
-| Hepatitis B — dose 1 | ☐ | | |
-| Newborn screening blood spot | ☐ | | Card taken by: |
-| Hearing screening | ☐ | | Pass ☐ / Refer ☐ → repeat booked: |
-| Newborn physical exam | ☐ | | Anything flagged: |
+| Vitamin K | ☑ | 26 Oct 2026 | Given at birth (TMC) |
+| BCG | ☑ | **27 Oct 2026** | TMC — left buttock; batch 125016C (health booklet photo, 13 Nov) |
+| Hepatitis B — dose 1 | ☑ | **27 Oct 2026** | TMC — Engerix-B, right thigh; batch AHBVD207BE (health booklet photo, 13 Nov) |
+| Newborn screening blood spot | ☑ | Sample **28 Oct 2026** | KKH NENS report received — all normal (see table below) |
+| Hearing screening | ☐ | | Pass ☐ / Refer ☐ → copy from discharge summary |
+| Newborn physical exam | ☐ | | Anything flagged: _(benign blue-grey patch on foot noted later)_ |
 | First feed observed (LC) | ☐ | | By: |
 
 **Screening results** _(usually back within 1–2 weeks — chase them if they don't arrive)_
@@ -142,7 +143,7 @@ A quick, painless automated test (usually otoacoustic emissions, sometimes ABR) 
 
 ## 9. Where these records get used
 
-- **CDA vaccination verification** for his Dependant's Pass needs confirmation of diphtheria and measles vaccination — it renews as the schedule progresses, so the birth-batch records are the start of that chain.
+- **Infant care & national registry** — Singapore-born children are **exempt** from MOM's CDA Verification of Vaccination Requirements (verified 13 Nov 2026), and TMC's birth doses are already in the national registry; keep the booklet copies for the PD and the January infant-care intake.
 - **Insurance** — if you are adding him to a plan within 30–90 days of birth, the discharge summary is what they ask for.
 - **The PD** — the Day 3–5 and 1-month visits both begin with "how did the birth go?", and having it written down beats reconstructing it from memory at 4 a.m.
 - **The paperwork folder** — every one of the items in §6 belongs in the same digital + printed folder described in [`../admin-and-money/42-day-paperwork-checklist.md`](../admin-and-money/42-day-paperwork-checklist.md).

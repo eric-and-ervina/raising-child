@@ -152,15 +152,15 @@ The line between "shattered" and "unwell" is not how tired she feels. It's these
 
 ## 8. The 12-week arc — and what it means for us
 
-Ervina's maternity leave is **12 weeks from 26 Oct 2026, ending ~Mon 18 Jan 2027** ([`../admin-and-money/42-day-paperwork-checklist.md`](../admin-and-money/42-day-paperwork-checklist.md) step 7). Both the recovery and the household plan are on that clock.
+Statutory maternity leave under the Employment Act is **12 weeks from 26 Oct 2026 (ending ~Mon 18 Jan 2027)** ([`../admin-and-money/42-day-paperwork-checklist.md`](../admin-and-money/42-day-paperwork-checklist.md) step 7). **Ervina's current plan (as of 30 Nov 2026)** is an earlier return on **Mon 21 Dec 2026** (annual leave 21–24 Dec intended, office 28–31 Dec with Eric's mother covering 25 Dec – 2 Jan, then infant care in January 2027) — which compresses the recovery and pumping timeline.
 
 | Marker | Roughly | What it's for |
 |---|---|---|
 | Day 3–5 | Thu 29 – Sat 31 Oct | Bleeding, feeding established, mood dips — the hardest stretch |
 | Week 2 | ~9 Nov | Blues should have lifted; stitches comfortable; bleeding lighter |
-| Week 6 | ~7 Dec | **Postnatal check with Dr Paul** — tear, bleeding, mood screen, core/PF gate |
-| Week 8–10 | Dec | Energy returns for most; this is when pumping-at-work plans and the childcare decision need to be made |
-| Week 12 | ~18 Jan 2027 | Return to work (or a deliberate decision not to). Care arrangement must already exist by then, not be discovered |
+| Week 6 | ~7 Dec | **Postnatal check with Dr Paul** — tear, bleeding, mood screen, core/PF gate. *(Status 30 Nov: cancelled while lochia still present, no new date booked — **no exercise until this clearance happens**.)* |
+| Weeks 8–9 | **Mon 21 Dec – Thu 31 Dec** | Ervina returns to work (annual leave 21–24 Dec intended; office 28–31 Dec — pumping rhythm in [`../food-and-feeding/caregiver-handover-sheet.md`](../food-and-feeding/caregiver-handover-sheet.md) Part B). Watch sleep debt and breast comfort closely |
+| Weeks 10–12 | **Jan 2027** | Infant care starts ([`../development/childcare-plan.md`](../development/childcare-plan.md)); statutory 12-week mark passes ~18 Jan. Keep protecting rest and book Dr Paul's review once lochia clears |
 
 ## 9. Visitors and help — "you are not hosting"
 

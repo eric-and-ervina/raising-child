@@ -14,10 +14,10 @@
 |---|---|---|---|---|---|
 | 1 | **Watch for MOM's extension reply** (email to Eric). It bridges the 7 Dec Special Pass expiry while the DP is decided. | Submitted 30 Nov; MOM replies within 3 working days. | Eric | ~Wed 3 Dec | ☐ |
 | 2 | **DP outcome check** — ask Stephanie / check myMOM. If approved, HR completes issuance (S$225, employer-paid; no fingerprint/photo step under 6). | Decision expected ~3 weeks from the 13 Nov filing. | Eric | Thu 4 Dec | ☐ |
-| 3 | **Decide the Kids Clinic vaccination package** (Package A Stage 1: $1,356.51 with GST vs pay-per-visit) and confirm the **PCV10 vs PCV20** discrepancy with the clinic. | The 22 Dec visit is the first package visit; à la carte that day is ~$499 with GST + consultation. | Both | Before Tue 22 Dec | ☐ |
-| 4 | **Draft the pumping programme + feeding sheet for Eric's mother** (office days 28–31 Dec; rhythm-and-drainage, not fixed ml — per-feed intake can't be measured). | She covers Eldric solo 28–31 Dec; the sheet has to exist before she arrives on 25 Dec. | Eric | Mid-Dec | ☐ |
+| 3 | **Decide the Kids Clinic vaccination package** (Package A Stage 1: $1,356.51 with GST vs pay-per-visit) and confirm the **PCV10 vs PCV20** discrepancy with the clinic → [`admin-and-money/first-year-budget.md`](admin-and-money/first-year-budget.md) | The 22 Dec visit is the first package visit; à la carte that day is ~$499 with GST + consultation. | Both | Before Tue 22 Dec | ☐ |
+| 4 | **Personalise & print the grandmother handover + pumping sheet** ([`food-and-feeding/caregiver-handover-sheet.md`](food-and-feeding/caregiver-handover-sheet.md)) — fill Eldric's soothing cues, Ervina's phone, and post-22 Dec bottle ceiling. | Draft ready; she covers Eldric solo 28–31 Dec and arrives 25 Dec. | Eric | Mid-Dec | 🔶 |
 | 5 | **Ervina's Dr Paul postpartum review — outstanding.** She cancelled outright (lochia still present) and chose no new date. It is also her exercise/diastasis clearance gate; no exercise until it happens. | Her call — recorded here so it isn't lost, not as a booking. | Ervina | — | ☐ |
-| 6 | **Thomson final bill / refund** — interim refund due is $1,241.35; the final bill still hasn't arrived (as of 26 Nov). Chase Patient Services mid-Dec if it stays silent. | The refund only follows the final bill. | Eric | ~15 Dec | ☐ |
+| 6 | **Thomson final bill / refund** — interim refund due is $1,241.35; the final bill still hasn't arrived (as of 26 Nov). Chase Patient Services mid-Dec if it stays silent → [`admin-and-money/first-year-budget.md`](admin-and-money/first-year-budget.md). | The refund only follows the final bill. | Eric | ~15 Dec | ☐ |
 
 ---
 
@@ -31,18 +31,18 @@
 | Discharge weight + % loss | `health/newborn-screening-and-discharge.md` §7 | ✅ 3,475 g (−3.2% from the 3,590 g birth weight) |
 | Bilirubin / jaundice | `health/newborn-screening-and-discharge.md` §7, `health/pd-visits-and-vaccinations.md` | 🔶 213 µmol/L at the 31 Oct visit (cutoff 250). **26 Nov: Dr Leo re-checked — still present but improving; no action ordered.** Watch: spread to legs/feet, too sleepy to feed, pale stools/dark urine, fever ≥38 °C |
 | Hearing screening result | `health/newborn-screening-and-discharge.md` §7 | ☐ blank |
-| Birth procedures actually given (Vitamin K, BCG, Hep B 1) | `health/newborn-screening-and-discharge.md` §7, vaccination table | ✅ All three given on 26 Oct (Vitamin K, BCG, Hep B dose 1) |
+| Birth procedures actually given (Vitamin K, BCG, Hep B 1) | `health/newborn-screening-and-discharge.md` §7, `health/pd-visits-and-vaccinations.md` | ✅ Vitamin K at birth (**26 Oct**); **BCG + Hep B dose 1 on 27 Oct** (TMC — confirmed from health booklet photo, 13 Nov) |
 | Day 3–5 weight | `health/pd-visits-and-vaccinations.md`, `health/weight-and-growth.md` §1/§7 | 🔶 No separate Day 3–5 reading on file; nearest: 3,475 g at discharge, 3.47 kg at the 31 Oct PD visit |
 | Day 10–14 weight (4–8 Nov) | `health/weight-and-growth.md` §1/§7, program §9 | ☐ blank |
 | Nearest hospital + 3 a.m. route | `health/red-flags-and-emergencies.md`, emergency card | ☐ blank |
 | Infant CPR course booked? | `health/red-flags-and-emergencies.md` | ☐ not booked |
 | DP submission date / status | `admin-and-money/42-day-paperwork-checklist.md` step 4 | 🔶 **Submitted 13 Nov 2026** (App. No. A131126527548); decision expected ~4 Dec; Special Pass extension filed 30 Nov as the bridge |
-| Insurance policy / group cover | checklist step 6 + folder list | ☐ not started — window runs to ~24 Jan 2027 at the 90-day end |
+| Insurance policy / group cover | [`admin-and-money/insurance.md`](admin-and-money/insurance.md) + checklist step 6 | ☐ not started — window runs to ~24 Jan 2027 at the 90-day end |
 | Ervina's exact return date | checklist step 7 | 🔶 **Mon 21 Dec 2026** planned; annual leave 21–24 Dec intended (not finalised); likely in office 28–31 Dec |
 | 1-month PD + 6-week check bookings | `health/pd-visits-and-vaccinations.md` | 🔶 1-month PD ✅ done 26 Nov (4.7 kg, 58 cm). 6-week check (Dr Paul) ☐ outstanding — cancelled, no new date |
 | Feeding decision (direct / expressed / mixed) + observed feed | `food-and-feeding/breastfeeding.md` §9 | ✅ Mostly direct breastfeeding + one expressed bottle/day; **bottle ceiling 105 ml** (Dr Leo, 26 Nov — 90 ml is already enough at 4.7 kg). Formula deferred until he calmly accepts it |
 | Household plan after confinement ends **22 Nov** | program §5 (Week 4) | ✅ Home cooking continues off-plan (post-confinement meal programme) |
-| Childcare research owner / decision | program §5, `development/` | 🔶 Infant care from **Jan 2027** (from 2 months old); centre provides no milk — parents supply bottles, breast milk, nappies; travel by public transport |
+| Childcare research owner / decision | [`development/childcare-plan.md`](development/childcare-plan.md) | 🔶 Infant care from **Jan 2027** (from 2 months old); centre provides no milk & does not wash bottles — parents supply bottles, breast milk, nappies; travel by public transport |
 
 ---
 
@@ -72,9 +72,9 @@
 - **Paperwork:** MOM extension reply (~3 Dec) and DP outcome (~4 Dec) land this week — the 7 Dec expiry is covered either way.
 - **Feeding:** night feeds on demand — no scheduled waking (settled 30 Nov; he is gaining ~36 g/day). Milk storage moves to **120 ml flat bags from 1 Dec**. Ervina pumps once a day + suction collector; the collector carries ~half the yield and is the spill risk.
 - **Health:** cradle cap (noticed 30 Nov) — soften with oil before the bath, gentle shampoo, never pick the scales; mention at the 22 Dec visit. Post-wash facial redness: pat-don't-rub test running (zero soap, lukewarm water, timed photos) — photos mid-flare are the evidence for Dr Leo.
-- **Admin:** start the pumping programme + feeding sheet for the 25 Dec grandmother cover.
+- **Admin:** personalise [`food-and-feeding/caregiver-handover-sheet.md`](food-and-feeding/caregiver-handover-sheet.md) for the 25 Dec grandmother cover, and start the employer/retail insurance check in [`admin-and-money/insurance.md`](admin-and-money/insurance.md).
 
-Full week-by-week: [`health/first-six-weeks-program.md`](health/first-six-weeks-program.md) §5.
+Full week-by-week: [`health/first-six-weeks-program.md`](health/first-six-weeks-program.md) §5 (wraps Sun 6 Dec) → from Mon 7 Dec, continue in [`health/weeks-7-to-12-transition.md`](health/weeks-7-to-12-transition.md).
 
 ---
 
@@ -109,9 +109,19 @@ Full week-by-week: [`health/first-six-weeks-program.md`](health/first-six-weeks-
 
 ---
 
-## Known stale spots (fix when you touch the file)
+## Single-source-of-truth & maintenance notes
 
-- `README.md` "Status" is a changelog and still describes Day 3 — it is not a status.
-- `parenting/parenting-guide-raising-a-healthy-grounded-boy.md:5` still says "11 weeks / week 29".
-- `shopping/chosen-shopping-list.md:685–687` still says EDD 1 Nov and moving 19 Sep.
-- The **7 Dec** date appears in several files. The extension request doesn't change the printed expiry — if MOM grants a new date, change it here first, then propagate.
+To prevent cross-file drift during busy weeks, update **one canonical home** first and link rather than duplicate:
+
+| Topic | Canonical file |
+|---|---|
+| This week's actions, blanks & deadlines | `NOW.md` |
+| PD visits, vaccines, weights & clinical notes | [`health/pd-visits-and-vaccinations.md`](health/pd-visits-and-vaccinations.md) |
+| Emergency numbers, IDs & 3 a.m. route | [`health/emergency-card.md`](health/emergency-card.md) |
+| Paperwork chain, Special Pass & DP | [`admin-and-money/42-day-paperwork-checklist.md`](admin-and-money/42-day-paperwork-checklist.md) |
+| Insurance & first-year money actuals | [`admin-and-money/insurance.md`](admin-and-money/insurance.md) · [`admin-and-money/first-year-budget.md`](admin-and-money/first-year-budget.md) |
+| Bottle transition, pumping & grandma cover | [`food-and-feeding/infant-care-transition-program.md`](food-and-feeding/infant-care-transition-program.md) · [`food-and-feeding/caregiver-handover-sheet.md`](food-and-feeding/caregiver-handover-sheet.md) |
+| Infant care logistics & intake sheet | [`development/childcare-plan.md`](development/childcare-plan.md) |
+
+- **Special Pass date note:** The **7 Dec** date appears in `NOW.md`, `42-day-paperwork-checklist.md`, and `emergency-card.md`. When MOM grants the extension or issues the DP, update `NOW.md` and `42-day-paperwork-checklist.md` first, then refresh `emergency-card.md`.
+- **Privacy reminder:** This repo contains real IDs (birth cert, FIN, passport, MOM app no., salary, phone). Keep the GitHub remote strictly **private**.

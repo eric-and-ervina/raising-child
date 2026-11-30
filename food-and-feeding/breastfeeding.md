@@ -113,23 +113,23 @@ Mixed feeding is covered in the source chapter and is not a failure state: if yo
 | **Thomson ParentCraft Centre** | **6251 4090** | Lactation consultation — you delivered at TMC; first call for latch / supply / observed-feed help |
 | **Thomson Medical Centre (main)** | **6250 2222** | Hospital / urgent routing |
 | **Breastfeeding Mothers' Support Group (BMSG)** | **6339 3558** (phone + WhatsApp, 9am–9pm daily) | Free volunteer counsellors (experienced breastfeeding mothers) — good for "is this normal?" at awkward hours |
-| **Your paediatrician** | _(add name + number here after first visit)_ | Weight, diapers, jaundice, sleepy-to-feed, vomiting |
-| **GP (for Ervina)** | _(add)_ | Fever + breast redness/pain (possible mastitis), perineal wound worries, feeling persistently low |
+| **Your paediatrician** | **Dr Leo Deng Jin — Kids Clinic @ Bukit Batok (Le Quest Mall) · 6011 1530** | Weight, diapers, jaundice, sleepy-to-feed, vomiting |
+| **GP (for Ervina)** | _(add — sync with [`../health/emergency-card.md`](../health/emergency-card.md))_ | Fever + breast redness/pain (possible mastitis), perineal wound worries, feeling persistently low |
 | **Emergency** | **995** | Any newborn red flag |
 
-> Add the TMC lactation consultant's name and Eldric's PD to this table before / just after discharge — future-you at 3 a.m. will be grateful.
+> Contacts canonical source: [`../health/emergency-card.md`](../health/emergency-card.md).
 
 ## 9. Open items for us
 
-> **Status — Tue 10 Nov 2026:** these are still open. The two that matter now are the **PD's name/number** (so the 3 a.m. call has a destination) and the **feeding decision** (direct / expressed / mixed), because the Week 4 bottle plan depends on it. Live actions: [`../NOW.md`](../NOW.md).
+> **Status — Mon 30 Nov 2026:** PD is settled (Dr Leo) and the feeding plan is established (**mostly direct breastfeeding + 1 expressed bottle/day; Dr Leo's bottle ceiling 105 ml** at 4.7 kg; formula deferred until he calmly accepts it; night feeds on demand from 30 Nov; 120 ml flat bags from 1 Dec). Live bottle/pumping execution lives in [`infant-care-transition-program.md`](infant-care-transition-program.md) and [`caregiver-handover-sheet.md`](caregiver-handover-sheet.md).
 
-- [ ] Ask TMC lactation to observe a feed before discharge (Wed 28 Oct) and save their contact above.
-- [ ] Confirm with the PD: vitamin D drops (often recommended for exclusively breastfed babies — already flagged in the shopping list §8, don't pre-buy a brand/dose).
-- [ ] Record what we actually decided — direct / expressed / mixed — and what worked, dated, in a short log section below.
-- [ ] Later (Weeks 8–10): pumping-at-work plan if Ervina continues past maternity leave.
+- [ ] Confirm with Dr Leo on **22 Dec**: **vitamin D drops** (brand + dose if recommended now).
+- [x] Record feeding decision — mostly direct breastfeeding + expressed bottle/day (≤105 ml ceiling per 26 Nov visit; see log below and [`infant-care-transition-program.md`](infant-care-transition-program.md) Part 6).
+- [x] Draft pumping-at-work & grandmother handover plan for 28–31 Dec office days → [`caregiver-handover-sheet.md`](caregiver-handover-sheet.md) Part B.
 
 ### Log — what actually worked
 
-_(Dated one-liners only. e.g. "27 Oct — cross-cradle latching better on left; right still shallow, asked ward nurse to check.")_
+_(Dated one-liners only. Detailed bottle-feed measurements live in [`infant-care-transition-program.md`](infant-care-transition-program.md) Part 6.)_
 
--
+- **26 Nov 2026** — 1-month check (Dr Leo): 4.7 kg, 58 cm (~36 g/day). Bottle ceiling set at **105 ml** (90 ml already enough at 4.7 kg); BioGaia drops continued to 5–6 months.
+- **30 Nov 2026** — Night feeds switched to on-demand (no scheduled waking). Ervina pumping once/day + suction collector (collector carries ~half the yield — main spill risk); flat **120 ml** storage bags from 1 Dec.

@@ -675,13 +675,11 @@ We also already have:
 - Short steaming rack
 
 
-Context:
+Context *(historical — recorded 29 Aug 2026 before the move and birth; Eldric was born Mon 26 Oct 2026)*:
 
 - Male baby
 - Location is in Singapore
-- About to move to new house (previously we only rent a room, so we couldn't cook much)
-- As the husband, I need to become my wife's 月嫂.
-- Today is 29 August 2026
-- We will move to the new house on 19 September 2026
-- Estimated due date is still 1 November 2026, but nothing wrong with buying things early
+- Moving to rented 689 sqft HDB flat on 19 September 2026 (previously renting a room)
+- Husband acting as 月嫂 (confinement cooking — ended 22 Nov 2026; home cooking continues off-plan)
+- Original estimated due date was 1 November 2026
 - The cooking appliances will definitely be of use earlier than the baby items

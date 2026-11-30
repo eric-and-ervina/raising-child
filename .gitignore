@@ -1,0 +1,13 @@
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local tooling / scratch
+.freebuff/
+*.tmp
+*.bak

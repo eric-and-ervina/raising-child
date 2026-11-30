@@ -5,7 +5,7 @@
 > **Companions:** dairy-by-day in [`../food-and-feeding/breastfeeding.md`](../food-and-feeding/breastfeeding.md) §4 · bottle volumes and paced feeding in [`../food-and-feeding/formula-and-bottles.md`](../food-and-feeding/formula-and-bottles.md) §3, §5 · the PD's record table in [`pd-visits-and-vaccinations.md`](pd-visits-and-vaccinations.md) · the overfeeding/reflex side in [`crying-and-soothing.md`](crying-and-soothing.md) §9.
 > *General information, not medical advice. The PD's scale and the PD's chart decide. This file exists so you walk into that visit with the right questions instead of panic.*
 >
-> **Record status — Tue 10 Nov 2026:** only the birth weight is filled. The Day 3–5, Day 7 and Day 10–14 checkpoints have passed. Fill them from the PD's readings (or your home scale) before the 1-month visit — the shape of the line is the whole point of this file. The live action list is [`../NOW.md`](../NOW.md).
+> **Record status — Mon 30 Nov 2026:** discharge (3,475 g), Day 6 (3.47 kg), and 1-month (4.7 kg) readings are filled below (~36 g/day gain — strong curve; Dr Leo set a **105 ml bottle ceiling** on 26 Nov, and night feeds moved to on-demand on 30 Nov). Official medical log: [`pd-visits-and-vaccinations.md`](pd-visits-and-vaccinations.md). Live actions: [`../NOW.md`](../NOW.md).
 
 ---
 
@@ -38,13 +38,13 @@ The numbers are ranges because babies are not on a schedule. The **flags** in th
 
 | Date | Age | Expected for a 3,590 g start | 🚩 Call the PD same day if | Actual (fill in) |
 |---|---|---|---|---|
-| **26 Oct** | Birth | **3,590 g** | — | 3,590 g |
-| **28 Oct (Day 3)** | Day 3 | 3,300–3,500 g (**3–8% loss**) | >10% loss = below **3,231 g** | |
-| **30 Oct (Day 5)** | Day 5 — the lowest point | 3,300–3,450 g (**4–8% loss**) | >10%, or still falling after Day 5 | |
-| **1 Nov (Day 7)** | Day 7 | 3,350–3,550 g (climbing again) | Not climbing at all | |
-| **5–8 Nov (Day 10–14)** | **The checkpoint** | **Back to 3,590 g** | **Not back to birth weight by Day 14** | |
-| **26 Nov (1 month)** | Month 1 | **4,400–4,800 g** (~25–35 g/day) | Under ~4,100 g, or flat for a week | |
-| **26 Dec (2 months)** | Month 2 | **5,300–5,900 g** | Under ~4,900 g, or a drop on the chart | |
+| **26 Oct** | Birth | **3,590 g** | — | **3,590 g** |
+| **28 Oct (Day 3)** | Day 3 (discharge) | 3,300–3,500 g (**3–8% loss**) | >10% loss = below **3,231 g** | **3,475 g** (−3.2%) |
+| **30–31 Oct (Day 5–6)** | Day 5–6 — the lowest point | 3,300–3,450 g (**4–8% loss**) | >10%, or still falling after Day 5 | **3,470 g** (31 Oct, Dr Janice) |
+| **1 Nov (Day 7)** | Day 7 | 3,350–3,550 g (climbing again) | Not climbing at all | _(no separate weigh)_ |
+| **5–8 Nov (Day 10–14)** | **The checkpoint** | **Back to 3,590 g** | **Not back to birth weight by Day 14** | _(no separate weigh — superseded by 1-month gain)_ |
+| **26 Nov (1 month)** | Month 1 | **4,400–4,800 g** (~25–35 g/day) | Under ~4,100 g, or flat for a week | **4,700 g** (4.7 kg, 58 cm — Dr Leo; ~36 g/day) |
+| **22 Dec (2 months)** | Month 2 (booked 11:30) | **5,300–5,900 g** | Under ~4,900 g, or a drop on the chart | |
 | **26 Jan (3 months)** | Month 3 | **6,100–6,800 g** | Under ~5,600 g, or two lines crossed downward | |
 
 **How to read this without panicking:**
@@ -208,13 +208,15 @@ Work down this list. The top two are the ones that get a same-day call.
 
 One line a week plus the PD's numbers. Copy the PD's readings into [`pd-visits-and-vaccinations.md`](pd-visits-and-vaccinations.md) as well — that's the official record.
 
-> **The log is empty after birth.** That is the gap, not a detail. Add the Day 3–5 and Day 10–14 numbers today; from here, one line every Sunday is enough.
+> **Official medical weights are synced from [`pd-visits-and-vaccinations.md`](pd-visits-and-vaccinations.md).** Add any Sunday home weights below; next PD weigh-in is **Tue 22 Dec 2026**.
 
 | Date | Weight | Change since last | Nappies (wet/dirty per 24 h) | Feeds per 24 h | Longest night gap | Notes |
 |---|---|---|---|---|---|---|
-| 26 Oct | 3,590 g (birth) | — | — | — | — | TMC |
-| | | | | | | |
-| | | | | | | |
+| 26 Oct | 3,590 g (birth) | — | — | — | — | TMC, 52 cm, head 35 cm |
+| 28 Oct | 3,475 g (discharge) | −115 g (−3.2%) | — | — | — | TMC discharge |
+| 31 Oct | 3,470 g (3.47 kg) | −5 g | — | — | — | Dr Janice; bilirubin 213 µmol/L (cutoff 250) |
+| 26 Nov | 4,700 g (4.7 kg) | +1,230 g (~36 g/day from birth) | — | — | — | Dr Leo (1-month); 58 cm; bottle ceiling **105 ml**; night feeds on demand from 30 Nov |
+| 22 Dec | | | | | | 2-month PD visit (booked 11:30) |
 
 **What to bring to every PD visit:** this table, the feed/nappy log, and **three written questions**. Not your phone full of forum screenshots.
 

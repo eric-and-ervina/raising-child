@@ -87,16 +87,15 @@ Feeding is demand-led; the *program* is what **you** do in each phase. Detail: [
 
 **If the plan becomes mixed feeding,** the switch is gradual: replace one feed at a time, over days, so Ervina doesn't get engorged or blocked ([`../food-and-feeding/formula-and-bottles.md`](../food-and-feeding/formula-and-bottles.md) §1). **Never** stop breastfeeding abruptly to "switch".
 
-## 7. Weeks 7–12 — the pumping ramp and the exit plan (Dec → 18 Jan 2027)
+## 7. Weeks 7–12 — the pumping ramp and the exit plan (superseded by live Dec–Jan plans)
 
-Only if Ervina is returning to work on **~Mon 18 Jan 2027** (12 weeks from birth).
-
-| When | Pumping step | Stash target |
-|---|---|---|
-| **Weeks 7–8** (7–20 Dec) | One pump a day, right after the first morning feed (10–15 min, or until 5 minutes after the flow stops). Whenever a bottle replaces a feed, pump to replace it | 2–4 portions of 90–120 ml |
-| **Weeks 9–10** (21 Dec – 3 Jan) | Add a second pump (midday or after the evening cluster) | 4–6 portions |
-| **Weeks 11–12** (4–18 Jan) | Rehearsal: one half-day out while the caregiver gives 1–2 bottles; one full work-hours rehearsal; finalise childcare | A day's worth (5–6 portions) + a written caregiver sheet |
-| **Back at work** | Pump every 3–4 hours (e.g. 10:00, 13:00, 16:00), 15–20 min both sides; fridge at work; cooler bag home | Rotate: oldest milk first |
+> **Updated 30 Nov 2026:** Ervina's planned return date moved up from the statutory 12-week end (~18 Jan 2027) to **Mon 21 Dec 2026** (annual leave 21–24 Dec intended, office 28–31 Dec with Eric's mother covering 25 Dec – 2 Jan, then **infant care from Jan 2027**).
+>
+> **Run the live files below instead of the original 18 Jan ramp:**
+> - **Post-Week-6 operating cadence & 22 Dec 2-month vaccine prep:** [`weeks-7-to-12-transition.md`](weeks-7-to-12-transition.md)
+> - **Phases 2–3 bottle & pumping program (1 Dec flat 120 ml bags, 10-bottle stock, 10-portion stash by 21 Dec, dress rehearsal, Jakarta/travel module):** [`../food-and-feeding/infant-care-transition-program.md`](../food-and-feeding/infant-care-transition-program.md)
+> - **Grandmother cover & office-day pumping sheet (25 Dec – 2 Jan):** [`../food-and-feeding/caregiver-handover-sheet.md`](../food-and-feeding/caregiver-handover-sheet.md)
+> - **Infant care onboarding (Jan 2027):** [`../development/childcare-plan.md`](../development/childcare-plan.md)
 
 **Storage rules stay the same** — fridge ≤4 days, freezer best within 6 months, never refreeze, never microwave, and in a >25 °C HDB room treat the 4-hour room-temperature window as a ceiling ([`../food-and-feeding/breastfeeding.md`](../food-and-feeding/breastfeeding.md) §6).
 
@@ -117,18 +116,18 @@ Answer these out loud, write the answers in §11, change one thing:
 
 | Date | What | Owner | Done |
 |---|---|---|---|
-| **Thu 29 – Sat 31 Oct** | Day 3–5 jaundice + weight visit | Both + Eldric | ☐ |
-| **~Mon 9 Nov** | Birth registration deadline (already done 27 Oct — verify docs) | Either | ✅ |
-| **~4–8 Nov (Day 10–14)** | Back to birth weight (PD or a scheduled weigh) | Both | ☐ |
-| **~22 Nov** | Confinement meals end — household plan takes over | Eric | ☐ |
-| **~Thu 26 Nov** | 1-month PD visit + Hep B dose 2 | Both | ☐ |
-| **Mon 7 Dec** | Ervina's 6-week postnatal check (Dr Paul) | Ervina | ☐ |
-| **Mon 7 Dec** | 42-day paperwork deadline — passport + DP, or extension filed | Eric | ☐ |
-| **~Sat 26 Dec** | 2-month PD visit + first vaccine round | Both | ☐ |
-| **Dec** | Childcare decision + waitlists (if going that route) | Both | ☐ |
-| **~Mon 18 Jan 2027** | Ervina's return to work — care arrangement already in place | Both | ☐ |
+| **Sat 31 Oct** | Day 3–5 jaundice + weight visit (Dr Janice: 3.47 kg; bilirubin 213 µmol/L) | Both + Eldric | ✅ |
+| **Tue 27 Oct** | Birth registration (ICA No. T2623027B; deadline 9 Nov / 7 Dec) | Either | ✅ |
+| **~4–8 Nov (Day 10–14)** | Back to birth weight *(no separate Day 10–14 weigh on file; superseded by 4.7 kg at 1-month check)* | Both | 🔶 |
+| **Sun 22 Nov** | Confinement meals ended — home cooking continues off-plan | Eric | ✅ |
+| **Thu 26 Nov** | 1-month PD visit (Dr Leo: 4.7 kg, 58 cm; bottle ceiling 105 ml; Hep B 2 folded into 22 Dec 6-in-1) | Both | ✅ |
+| **Mon 7 Dec** | Ervina's 6-week postnatal check (Dr Paul — **cancelled while lochia present; no new date booked yet**) | Ervina | ☐ |
+| **Mon 7 Dec** | 42-day paperwork deadline — passport collected 11 Nov, DP filed 13 Nov (~4 Dec decision), Special Pass extension filed 30 Nov (~3 Dec reply) | Eric | 🔶 |
+| **Mon 21 Dec** | Ervina returns to work (annual leave 21–24 Dec intended; office 28–31 Dec with Eric's mother covering 25 Dec – 2 Jan) | Both | ☐ |
+| **Tue 22 Dec, 11:30** | 2-month PD visit + vaccines (6-in-1, Rotarix, PCV10 — confirm PCV10 vs PCV20 + package before visit) | Both | ☐ |
+| **Jan 2027** | Infant care starts ([`../development/childcare-plan.md`](../development/childcare-plan.md)) | Both | ☐ |
 
-> **Status — Tue 10 Nov 2026:** the first two checkpoints (Day 3–5, back to birth weight) are past and still `☐`. Record the actual numbers, then mark them. A checkpoint that stays blank is the one you will wish you had at the 1-month visit. Live actions: [`../NOW.md`](../NOW.md).
+> **Status — Mon 30 Nov 2026 (Week 6):** this program finishes on **Sun 6 Dec**. From Mon 7 Dec, continue in [`weeks-7-to-12-transition.md`](weeks-7-to-12-transition.md) and [`../NOW.md`](../NOW.md).
 
 ## 10. When the program is failing — change something, don't tough it out
 

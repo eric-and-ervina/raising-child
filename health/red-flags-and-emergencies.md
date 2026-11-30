@@ -5,7 +5,7 @@
 >
 > **Everything that is *not* an emergency lives in [`illness-care.md`](illness-care.md)** — the snuffly nose, the posset, the rash, the vaccination reaction, and what is safe to do at home. This file is the go-now list only; that one is the sick-day manual. If you're not sure which you're in, run the 60-second check in [`illness-care.md`](illness-care.md) §1.
 >
-> **Personalise this file today.** The generic numbers are filled; *our* PD, *our* hospital route and *our* CPR course are not. Capture them once on [`emergency-card.md`](emergency-card.md), then copy the PD number and route back here. Live actions: [`../NOW.md`](../NOW.md).
+> **Personalise once in [`emergency-card.md`](emergency-card.md)** — that card is the single source of truth for contacts and hospital routes. Our PD is filled below; **nearest 3 a.m. hospital route** and **infant CPR course** are still open in [`../NOW.md`](../NOW.md).
 
 ---
 
@@ -72,7 +72,7 @@ Reading this is not training. **Book a hands-on infant first-aid/CPR course in t
 | Thomson ParentCraft (lactation) | **6251 4090** |
 | BMSG breastfeeding helpline (9am–9pm) | **6339 3558** |
 | KKH (24h Children's Emergency) | **+65 6225 5554** |
-| Our paediatrician | _(add name, clinic, number at the first visit — see [`pd-visits-and-vaccinations.md`](pd-visits-and-vaccinations.md))_ |
+| Our paediatrician | **Dr Leo Deng Jin — Kids Clinic @ Bukit Batok (Le Quest Mall) · 6011 1530** *(after-hours route still to confirm — see [`emergency-card.md`](emergency-card.md))* |
 | SOS emotional support (24h) | **1-767** / WhatsApp **9151 1767** |
 | IMH Mental Health Helpline (24h) | **6389 2222** |
 
